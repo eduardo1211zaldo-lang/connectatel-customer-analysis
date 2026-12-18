@@ -36,29 +36,13 @@ Jupyter Notebook
 
 # Datasets
 
-Archivo
+Archivo                             Descripción                                Registros originales
 
-Descripción
+plans.csv           Características, precios y beneficios de los planes                  2
 
-Registros originales
+users_latam.csv    Información demográfica y comercial de clientes                     4,000
 
-plans.csv
-
-Características, precios y beneficios de los planes
-
-2
-
-users_latam.csv
-
-Información demográfica y comercial de clientes
-
-4,000
-
-usage.csv
-
-Registros de llamadas y mensajes
-
-40,000
+usage.csv                Registros de llamadas y mensajes                              40,000
 
 # Metodología
 
